@@ -19,11 +19,10 @@
 
 I'm a **Software Engineer** based in **Kathmandu, Nepal**, specialising in backend engineering, SaaS development, AI/ML and intelligent automation. I build Python and TypeScript services, scalable REST APIs, data pipelines and machine learning solutions, with a focus on production-ready systems that bring AI into real-world applications.
 
-- 🧠 **AI & LLMs:** LLM integration, **LangChain**, AI agents, **RAG** pipelines, prompt engineering & AI guardrails
-- ⚙️ **Backend:** Python & TypeScript services, scalable REST APIs, data pipelines
-- 🎓 **Education:** BSc (Hons) Computing, Leeds Beckett University 
-- 💼 **Open to:** **AI/ML Engineer**, **Backend Engineer** & **AI Software Engineer** opportunities
-
+* 🔭 Working on: AI agents & RAG pipelines powered by LLMs and LangChain
+* 🌱 Exploring: Prompt engineering & AI guardrails for production-ready LLM apps
+* 🛠️ Stack: Python, TypeScript, LangChain, REST APIs, Data Pipelines
+* 🎓 Education: BSc (Hons) Computing, Leeds Beckett University
 
 ---
 
