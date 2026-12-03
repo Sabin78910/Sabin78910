@@ -23,7 +23,7 @@ I'm a **Software Engineer** based in **Kathmandu, Nepal**, specialising in backe
 - ⚙️ **Backend:** Python & TypeScript services, scalable REST APIs, data pipelines
 - 🎓 **Education:** BSc (Hons) Computing, Leeds Beckett University 
 - 💼 **Open to:** **AI/ML Engineer**, **Backend Engineer** & **AI Software Engineer** opportunities
-- 📫 **Reach me:** [sabinkhanal13@gmail.com](mailto:sabinkhanal13@gmail.com)
+
 
 ---
 
