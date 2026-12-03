@@ -21,7 +21,7 @@ I'm a **Software Engineer** based in **Kathmandu, Nepal**, specialising in backe
 
 - 🧠 **AI & LLMs:** LLM integration, **LangChain**, AI agents, **RAG** pipelines, prompt engineering & AI guardrails
 - ⚙️ **Backend:** Python & TypeScript services, scalable REST APIs, data pipelines
-- 🎓 **Education:** BSc (Hons) Computing, Leeds Beckett University ([The British College](https://www.thebritishcollege.edu.np/)), 2022 – 2025
+- 🎓 **Education:** BSc (Hons) Computing, Leeds Beckett University ([The British College]), 2022 – 2025
 - 💼 **Open to:** **AI/ML Engineer**, **Backend Engineer** & **AI Software Engineer** opportunities
 - 📫 **Reach me:** [sabinkhanal13@gmail.com](mailto:sabinkhanal13@gmail.com)
 
