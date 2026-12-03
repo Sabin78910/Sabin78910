@@ -61,14 +61,6 @@ I'm a **Software Engineer** based in **Kathmandu, Nepal**, specialising in backe
   <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="AWS" title="AWS" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic">
-  <img src="https://img.shields.io/badge/Oracle%20Database%20%26%20APEX-C74634?style=flat-square" alt="Oracle Database and APEX">
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
-  <img src="https://img.shields.io/badge/QA%20%26%20UAT-555555?style=flat-square" alt="QA and UAT">
-  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-555555?style=flat-square" alt="Agile / Scrum">
-</p>
 
 ---
 
