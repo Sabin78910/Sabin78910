@@ -21,7 +21,7 @@ I'm a **Software Engineer** based in **Kathmandu, Nepal**, specialising in backe
 
 * 🔭 Currently building: Production grade LLM applications, including autonomous AI agents
 * 🧪 Focus areas: Prompt engineering, AI guardrails, and output-quality evaluation for reliable, safe model behaviour
-* 🛠️ Core stack: Python · TypeScript · LangChain · RESTful APIs · Data Pipelines
+* 🛠️ Core stack: Python · TypeScript · LangChain · RESTful APIs · Data Pipelines· Docker
 * 🎓 Education: BSc (Hons) Computing, Leeds Beckett University
 * 💼 Open to: AI/ML Engineering, Backend Engineering, and AI Software Engineering roles, plus LLM training and evaluation projects
 
